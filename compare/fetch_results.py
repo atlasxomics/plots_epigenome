@@ -193,7 +193,7 @@ else:
     label="Reference Geneome",
     default=None,
     key="compare_genome",
-    options=("hg38", "mm10", "mm39", "rn6"),
+    options=("hg38", "mm10", "mm39", "rn6", "rn8"),
     appearance={
       "help_text": "Reference genome for experiment."
     }

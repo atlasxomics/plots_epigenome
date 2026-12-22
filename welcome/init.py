@@ -79,7 +79,10 @@ SEQLOGO_JSON_FILENAMES = {
     "mm10": "seqlogo_mm10.json",
     "mm39": "seqlogo_mm10.json",
     "rn6": "seqlogo_rn6.json",
+    "rn8": "seqlogo_rn6.json",
 }
+# igv.js has no "rn8" id; UCSC hosts GRCr8 only as a GenArk assembly.
+IGV_GENOMES = {"rn8": "GCF_036323735.1"}
 SEQLOGO_BASES = ["A", "C", "G", "T"]
 SEQLOGO_BASE_COLORS = {
     "A": "#2E8B57",

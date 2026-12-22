@@ -58,7 +58,7 @@ if coverages_group.value is not None and coverages_genome.value is not None:
         })
 
     opts: IGVOptions = {
-        "genome": coverages_genome.value,
+        "genome": IGV_GENOMES.get(coverages_genome.value, coverages_genome.value),
         "tracks": tracks,
     }
 
