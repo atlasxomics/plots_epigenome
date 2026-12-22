@@ -43,7 +43,7 @@ if wf_bigwigs_signal.sample() == True:
       })
   
   opts: IGVOptions = {
-      "genome": igv_genome,
+      "genome": IGV_GENOMES.get(igv_genome, igv_genome),
       "tracks": tracks,
   }
   
